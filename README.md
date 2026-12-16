@@ -1,4 +1,4 @@
-# Hola, soy Santiago 👋
+# Hola, soy Santiago 
 
 Estudio Ingeniería de Sistemas en la Universidad Libre de Cali, Colombia. Me gustan la inteligencia artificial, las redes neuronales y el desarrollo web. También edito videos.
 
