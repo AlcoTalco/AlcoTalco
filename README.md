@@ -16,7 +16,6 @@
   <a href="https://www.linkedin.com/in/posso4116bb196/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.youtube.com/@SantiagoCuestiona"><img src="https://img.shields.io/badge/YouTube-FF0000?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="Santiago Cuestiona" /></a>
   <a href="https://www.instagram.com/santiagocuestiona/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
-  <a href="https://portfolio-santiago-editor.vercel.app/"><img src="https://img.shields.io/badge/Portafolio-1e293b?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portafolio audiovisual" /></a>
 </p>
 
 ## Proyectos
