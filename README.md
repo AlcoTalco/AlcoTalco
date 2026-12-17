@@ -19,7 +19,7 @@
   <a href="https://portfolio-santiago-editor.vercel.app/"><img src="https://img.shields.io/badge/Portafolio-1e293b?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portafolio audiovisual" /></a>
 </p>
 
-## Explorando la inteligencia artificial
+## Proyectos
 
 <table>
   <tr>
@@ -38,31 +38,29 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/AlcoTalco/aprendizaje-refuerzo-dqn"><img width="100%" src="https://raw.githubusercontent.com/AlcoTalco/aprendizaje-refuerzo-dqn/main/assets/cover.jpg" alt="Agente entrenado y seguimiento del aprendizaje"/></a>
-      <br /><a href="https://github.com/AlcoTalco/aprendizaje-refuerzo-dqn"><strong>Aprendizaje por refuerzo</strong></a>
-      <br />¿Cómo aprende un agente a partir de sus errores?<br /><sub>DQN · Ms. Pac-Man · Python</sub>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/AlcoTalco/visionscene-ai"><img width="100%" src="https://raw.githubusercontent.com/AlcoTalco/visionscene-ai/main/assets/metricas.svg" alt="Métricas registradas de los experimentos de visión artificial"/></a>
-      <br /><a href="https://github.com/AlcoTalco/visionscene-ai"><strong>VisionScene AI</strong></a>
-      <br />¿Qué significa ver para una inteligencia artificial?<br /><sub>YOLO · Python · Visión artificial</sub>
-    </td>
-  </tr>
-</table>
-
-## Construyendo aplicaciones
-
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
       <a href="https://github.com/AlcoTalco/uli-guia-de-grado"><img width="100%" src="https://raw.githubusercontent.com/AlcoTalco/uli-guia-de-grado/main/assets/cover.jpg" alt="Portada gráfica de Uli"/></a>
       <br /><a href="https://github.com/AlcoTalco/uli-guia-de-grado"><strong>Uli</strong></a>
       <br />¿Qué podemos lograr con un modelo pequeño y una buena arquitectura?<br /><sub>TinyLlama 1.1B · Flask · Local</sub>
     </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/AlcoTalco/aprendizaje-refuerzo-dqn"><img width="100%" src="https://raw.githubusercontent.com/AlcoTalco/aprendizaje-refuerzo-dqn/main/assets/cover.jpg" alt="Agente entrenado y seguimiento del aprendizaje"/></a>
+      <br /><a href="https://github.com/AlcoTalco/aprendizaje-refuerzo-dqn"><strong>Aprendizaje por refuerzo</strong></a>
+      <br />¿Cómo aprende un agente a partir de sus errores?<br /><sub>DQN · Ms. Pac-Man · Python</sub>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/AlcoTalco/backline-catalogo"><img width="100%" src="https://github.com/user-attachments/assets/4cc2a7cc-d8fe-4761-8906-39522fa28163" alt="Página de inicio de Backline"/></a>
       <br /><a href="https://github.com/AlcoTalco/backline-catalogo"><strong>Backline</strong></a>
       <br />Un catálogo comercial y sistema de solicitudes para un cliente real.<br /><sub>Next.js · TypeScript · React</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/AlcoTalco/visionscene-ai"><img width="100%" src="https://raw.githubusercontent.com/AlcoTalco/visionscene-ai/main/assets/metricas.svg" alt="Métricas registradas de los experimentos de visión artificial"/></a>
+      <br /><a href="https://github.com/AlcoTalco/visionscene-ai"><strong>VisionScene AI</strong></a>
+      <br />¿Qué significa ver para una inteligencia artificial?<br /><sub>YOLO · Python · Visión artificial</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/AlcoTalco/santiago-editor"><img width="100%" src="https://github.com/user-attachments/assets/6b53d997-c240-419a-be22-2d97b8252ac5" alt="Página de inicio de Santiago Editor"/></a>
