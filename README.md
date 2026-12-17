@@ -1,7 +1,3 @@
-<p align="center">
-  <img align="center" width="160" src="https://avatars.githubusercontent.com/u/175076392?v=4" alt="Santiago Posso Vaca" />
-</p>
-
 <h1 align="center">¡Hola! Soy Santiago.</h1>
 
 <p align="center">
@@ -52,9 +48,9 @@
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <a href="https://github.com/AlcoTalco/backline-catalogo"><img width="100%" src="https://github.com/user-attachments/assets/4cc2a7cc-d8fe-4761-8906-39522fa28163" alt="Página de inicio de Backline"/></a>
+      <a href="https://github.com/AlcoTalco/backline-catalogo"><img width="100%" src="https://github.com/user-attachments/assets/52db691c-e391-4209-ad38-3d408a344afc" alt="Catálogo real de Backline"/></a>
       <br /><a href="https://github.com/AlcoTalco/backline-catalogo"><strong>Backline</strong></a>
-      <br />Un catálogo comercial y sistema de solicitudes para un cliente real.<br /><sub>Next.js · TypeScript · React</sub>
+      <br />Un catálogo comercial y sistema de solicitudes para un cliente real.<br /><sub>Código de producción privado · Next.js · TypeScript · React</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/AlcoTalco/visionscene-ai"><img width="100%" src="https://raw.githubusercontent.com/AlcoTalco/visionscene-ai/main/assets/metricas.svg" alt="Métricas registradas de los experimentos de visión artificial"/></a>
@@ -64,7 +60,7 @@
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/AlcoTalco/santiago-editor"><img width="100%" src="https://github.com/user-attachments/assets/6b53d997-c240-419a-be22-2d97b8252ac5" alt="Página de inicio de Santiago Editor"/></a>
       <br /><a href="https://github.com/AlcoTalco/santiago-editor"><strong>Santiago Editor</strong></a>
-      <br />El portafolio que construí para mostrar mi trabajo como editor de video.<br /><sub>React · TypeScript · Vite</sub>
+      <br />El portafolio que construí para mostrar mi trabajo como editor de video.<br /><sub>Código público · React · TypeScript · Vite</sub>
     </td>
   </tr>
 </table>
