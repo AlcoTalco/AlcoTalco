@@ -50,7 +50,7 @@
   </tr>
 </table>
 
-## 💻 Construyendo aplicaciones
+## Construyendo aplicaciones
 
 <table>
   <tr>
