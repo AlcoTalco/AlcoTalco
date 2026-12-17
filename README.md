@@ -49,7 +49,7 @@
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/AlcoTalco/Backline-Showcase"><img width="100%" src="https://github.com/user-attachments/assets/406e0253-9603-472e-9e4b-0978fe4b3a2e" alt="Catálogo real de Backline"/></a>
-      <br /><a href="https://github.com/AlcoTalco/Backline-Showcase"><strong>Backline</strong></a>
+      <br /><a href="https://github.com/AlcoTalco/Backline-Showcase"><strong>Backline Showcase</strong></a>
       <br />Un catálogo comercial y sistema de solicitudes para un cliente real.<br /><sub>Showcase público · Código privado · Next.js · TypeScript · React</sub>
     </td>
     <td width="33%" align="center" valign="top">
