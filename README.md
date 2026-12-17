@@ -19,7 +19,7 @@
   <a href="https://portfolio-santiago-editor.vercel.app/"><img src="https://img.shields.io/badge/Portafolio-1e293b?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Portafolio audiovisual" /></a>
 </p>
 
-## 🧠 Explorando la inteligencia artificial
+## Explorando la inteligencia artificial
 
 <table>
   <tr>
