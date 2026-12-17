@@ -33,7 +33,7 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="https://github.com/AlcoTalco/uli-guia-de-grado"><img width="100%" src="https://github.com/user-attachments/assets/3945c9f6-cf68-4718-a025-f73f9ab7e0a5" alt="Interfaz real de Uli ejecutada localmente"/></a>
+      <a href="https://github.com/AlcoTalco/uli-guia-de-grado"><img width="100%" src="https://github.com/user-attachments/assets/410e33b0-aadc-416b-bab8-c96ed8ce9e42" alt="Interfaz real de Uli ejecutada localmente"/></a>
       <br /><a href="https://github.com/AlcoTalco/uli-guia-de-grado"><strong>Uli</strong></a>
       <br />¿Qué podemos lograr con un modelo pequeño y una buena arquitectura?<br /><sub>TinyLlama 1.1B · Flask · Local</sub>
     </td>
