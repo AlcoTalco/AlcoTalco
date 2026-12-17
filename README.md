@@ -19,7 +19,7 @@
 <table>
   <tr>
     <td width="60%" valign="middle">
-      <a href="https://github.com/AlcoTalco/ADERION-Showcase"><img width="100%" src="https://raw.githubusercontent.com/AlcoTalco/ADERION-Showcase/main/assets/aderion.jpg" alt="Interfaz de escritorio de ADERION" /></a>
+      <a href="https://github.com/AlcoTalco/ADERION-Showcase"><img width="100%" src="https://raw.githubusercontent.com/AlcoTalco/ADERION-Showcase/main/assets/aderion-sin-puntero.png" alt="Interfaz de escritorio de ADERION" /></a>
     </td>
     <td width="40%" valign="middle">
       <h2><a href="https://github.com/AlcoTalco/ADERION-Showcase">ADERION</a></h2>
@@ -48,9 +48,9 @@
 <table>
   <tr>
     <td width="33%" align="center" valign="top">
-      <a href="https://github.com/AlcoTalco/backline-catalogo"><img width="100%" src="https://github.com/user-attachments/assets/52db691c-e391-4209-ad38-3d408a344afc" alt="Catálogo real de Backline"/></a>
-      <br /><a href="https://github.com/AlcoTalco/backline-catalogo"><strong>Backline</strong></a>
-      <br />Un catálogo comercial y sistema de solicitudes para un cliente real.<br /><sub>Código de producción privado · Next.js · TypeScript · React</sub>
+      <a href="https://github.com/AlcoTalco/Backline-Showcase"><img width="100%" src="https://github.com/user-attachments/assets/406e0253-9603-472e-9e4b-0978fe4b3a2e" alt="Catálogo real de Backline"/></a>
+      <br /><a href="https://github.com/AlcoTalco/Backline-Showcase"><strong>Backline</strong></a>
+      <br />Un catálogo comercial y sistema de solicitudes para un cliente real.<br /><sub>Showcase público · Código privado · Next.js · TypeScript · React</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/AlcoTalco/visionscene-ai"><img width="100%" src="https://raw.githubusercontent.com/AlcoTalco/visionscene-ai/main/assets/metricas.svg" alt="Métricas registradas de los experimentos de visión artificial"/></a>
